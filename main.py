@@ -9,7 +9,7 @@ import json
 app = FastAPI()
 
 
-# Load and Save JSON Data
+# Load and Save JSON Data:These are the helper functions
 
 def load_data():
     with open('patients.json', 'r') as f:
@@ -23,7 +23,7 @@ def save_data(data):
 
 
 
-# Patient Model
+# Patient Model: these are the pydantic model
 
 
 class Patient(BaseModel):
